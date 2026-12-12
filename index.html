@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4A0512">
+  <title>Aarav &amp; Meera — Royal Vivah Patrika</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- floating petals over the whole screen -->
+<div class="petal-sky" id="petalSky" aria-hidden="true"></div>
+
+<div class="sheet" id="sheet">
+
+  <!-- ================= TORAN BAR ================= -->
+  <div class="toran">
+    <p class="toran-top"><span class="om">ॐ</span><span class="deva">॥ श्री गणेशाय नमः ॥</span><span class="om">ॐ</span></p>
+    <p class="toran-sub deva">मंगलम् भगवान विष्णुः मंगलम् गरुड़ध्वजः</p>
+    <div class="toran-row">
+      <svg class="lotus" viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#E67E22"/></svg>
+      <span class="line"></span>
+      <span class="mid deva">शुभ लाभ</span>
+      <span class="line"></span>
+      <svg class="lotus" viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#E67E22"/></svg>
+    </div>
+  </div>
+
+  <!-- marigold garland (drawn by script.js) -->
+  <svg class="garland" id="garland" viewBox="0 0 440 40" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+  <!-- gold dust inside sheet -->
+  <div class="dust" id="dust" aria-hidden="true"></div>
+
+  <!-- ================= HERO / ENVELOPE ================= -->
+  <section class="sec hero">
+    <div class="status">
+      <span class="status-label ls"><i class="status-dot"></i><span id="statusText">Shubh Vivah Nimantran Patrika</span></span>
+      <button class="status-toggle ls" id="statusToggle" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <span id="toggleText">Unseal Patrika</span>
+      </button>
+    </div>
+
+    <div class="env" id="env">
+      <div class="env-outer">
+        <div class="env-inner" id="envInner">
+
+          <!-- the letter / patrika -->
+          <div class="letter" id="letter">
+            <div class="letter-crest">
+              <span class="cr-side"><i class="cr-ring">✿</i><span class="deva">शुभ</span></span>
+              <span class="cr-badge ls">Royal Vivah Patrika</span>
+              <span class="cr-side"><span class="deva">लाभ</span><i class="cr-ring">✿</i></span>
+            </div>
+            <div class="letter-shloka deva">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</div>
+            <p class="letter-proclaim deva">॥ शुभ विवाह ॥</p>
+            <p class="letter-lead ls">Together with their families</p>
+            <div class="letter-names">
+              <h1>Aarav <span>&amp;</span> Meera</h1>
+              <p class="deva">आरव संग मीरा</p>
+            </div>
+
+            <!-- revealed after unsealing -->
+            <div class="letter-more" id="letterMore">
+              <div class="more-inner">
+                <div class="blessing-box">
+                  <p class="bb-title ls">With the divine blessings of our beloved elders</p>
+                  <span class="bb-rule"></span>
+                  <p class="rel ls">Son of</p>
+                  <p class="fam">Mrs. Sunita &amp; Mr. Rajesh Sharma</p>
+                  <p class="rel ls">Daughter of</p>
+                  <p class="fam">Mrs. Meena &amp; Mr. Sanjay Deshpande</p>
+                </div>
+                <p class="quote">“Sharma &amp; Deshpande families request the auspicious honour of your gracious presence and blessings as our children embark on their sacred journey of Saat Phere.”</p>
+                <p class="quote-hi deva">“अतिथि देवो भव: — आपके आने से हमारे उत्सव की शोभा बढ़ेगी।”</p>
+                <button class="btn-royal ls" id="viewUtsav" type="button">View Vivah Utsav / Ceremonies</button>
+                <button class="btn-ghost ls" id="reseal2" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                  Re-seal
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- quilted flap -->
+          <div class="flap" id="flap">
+            <svg class="flap-shape" viewBox="0 0 400 170" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="flapG" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#8E1428"/><stop offset="1" stop-color="#5C0B18"/>
+                </linearGradient>
+                <pattern id="quilt" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <rect width="18" height="18" fill="none"/>
+                  <path d="M0 0H18M0 0V18" stroke="#D4AF37" stroke-opacity=".35" stroke-width=".8"/>
+                  <circle cx="0" cy="0" r="1.3" fill="#FFE79A" fill-opacity=".55"/>
+                </pattern>
+              </defs>
+              <path d="M0 0H400V46Q300 74 222 150Q200 168 178 150Q100 74 0 46Z" fill="url(#flapG)"/>
+              <path d="M0 0H400V46Q300 74 222 150Q200 168 178 150Q100 74 0 46Z" fill="url(#quilt)"/>
+              <path d="M0 46Q100 74 178 150Q200 168 222 150Q300 74 400 46" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+              <path d="M0 38Q100 66 180 140Q200 156 220 140Q300 66 400 38" fill="none" stroke="#FFE79A" stroke-opacity=".5" stroke-width=".8" stroke-dasharray="3 4"/>
+            </svg>
+            <div class="flap-crest deva">✿ ॥ श्री गणेशाय नमः ॥ ✿</div>
+          </div>
+
+          <!-- seal -->
+          <div class="burst" id="burst"></div>
+          <button class="seal" id="seal" type="button" aria-label="Unseal the invitation">
+            <span class="seal-aura"></span>
+            <span class="seal-wax"><span>A<em>&amp;</em>M</span></span>
+            <span class="seal-hint ls">Tap to Unseal</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HIDDEN UNTIL UNSEALED ================= -->
+  <div class="after" id="after">
+
+    <!-- Sacred date: scratch card -->
+    <section class="sec" id="dateSec">
+      <div class="panel date rise">
+        <p class="date-kicker"><span class="rule"></span><span class="deva">शुभ लग्न मुहूर्त</span><span>·</span><span class="ls">Sacred Date</span><span class="rule"></span></p>
+        <p class="date-hint-hi deva">तारीख देखने के लिए सोने की परत स्क्रैच करें</p>
+        <p class="date-hint ls">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9 10h6"/></svg>
+          Scratch with gold coin or finger to reveal Shubh Muhurat
+        </p>
+
+        <div class="scratch" id="scratch">
+          <div class="reveal" id="reveal">
+            <svg class="watermark" viewBox="0 0 100 70"><path d="M50 4c8 12 8 30 0 50-8-20-8-38 0-50zM50 54C38 44 20 40 6 44c8 14 26 18 44 10zm0 0c12-10 30-14 44-10-8 14-26 18-44 10z" fill="currentColor"/></svg>
+            <span class="reveal-badge ls">✦ Auspicious Muhurat Revealed ✦</span>
+            <h2 class="reveal-day">Friday, 12 March 2027</h2>
+            <p class="reveal-muhurat deva">Auspicious Vivah Muhurat: 11:30 AM IST</p>
+            <p class="reveal-panchang">मार्गशीर्ष कृष्ण पक्ष तृतीया · Hast Nakshatra</p>
+            <div class="count" id="count">
+              <div><b data-k="d">00</b><span>Days · दिवस</span></div>
+              <div><b data-k="h">00</b><span>Hours · प्रहर</span></div>
+              <div><b data-k="m">00</b><span>Mins · पल</span></div>
+              <div><b data-k="s">00</b><span>Secs · क्षण</span></div>
+            </div>
+            <a class="cal-btn ls" id="muhuratCal" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+              Add Muhurat to Calendar
+            </a>
+          </div>
+          <canvas class="foil" id="foil"></canvas>
+          <div class="sparks" id="sparks"></div>
+        </div>
+
+        <div class="scratchbar">
+          <div class="meter"><span class="track"><i id="scratchFill"></i></span><span class="pct" id="scratchPct">0%</span></div>
+          <div class="sb-buttons">
+            <button class="sb-reveal ls" id="revealNow" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
+              Reveal Instantly
+            </button>
+            <button class="sb-reset ls" id="resetFoil" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prem katha -->
+    <section class="sec">
+      <div class="head rise">
+        <span class="head-hi deva">॥ प्रेम कथा ॥</span>
+        <h2 class="h2">How It All Began</h2>
+        <p class="sub">Destined by stars, celebrated with sacred traditions</p>
+      </div>
+      <div class="story" id="story">
+        <span class="stem" id="stem"></span>
+        <div class="chapter c0">
+          <span class="knot"><svg viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#FFE79A"/></svg></span>
+          <div class="ch-top"><span class="ls">2019 · Pune</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 18 0H3z"/><path d="M12 12v7a2 2 0 0 1-4 0"/></svg></div>
+          <h3>Where it began</h3>
+          <p>A borrowed umbrella on a rainy evening at Fergusson College — and a conversation that never really ended.</p>
+        </div>
+        <div class="chapter c1">
+          <span class="knot"><svg viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#FFE79A"/></svg></span>
+          <div class="ch-top"><span class="ls">2025 · Lonavala</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z"/></svg></div>
+          <h3>The question</h3>
+          <p>Under a sky full of lanterns, he asked. She said yes before he finished the sentence.</p>
+        </div>
+        <div class="chapter c2">
+          <span class="knot"><svg viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#FFE79A"/></svg></span>
+          <div class="ch-top"><span class="ls">2026</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="5" r="2"/><circle cx="16" cy="5" r="2"/><path d="M6 21v-6H4l2-7h4l2 7h-2v6M14 21v-8l-1-5h6l-1 5v8"/></svg></div>
+          <h3>Forever begins</h3>
+          <p>Two families, one celebration — and we can't wait to share it with you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="sec" id="utsav">
+      <div class="head rise">
+        <span class="head-hi deva">॥ विवाह उत्सव ॥</span>
+        <h2 class="h2">The Auspicious Celebrations</h2>
+        <p class="sub">Please grace each sacred ritual with your presence</p>
+      </div>
+      <div class="events" id="events"><!-- rendered by script.js --></div>
+    </section>
+
+    <!-- Venue -->
+    <section class="sec">
+      <div class="panel venue rise">
+        <p class="venue-kicker ls">The Royal Destination · <span class="deva">विवाह स्थल</span></p>
+        <svg class="venue-palace" viewBox="0 0 120 60" aria-hidden="true">
+          <path d="M10 58V34h10V26l5-6 5 6v8h12V22l8-10 8 10v-6l4-8 4 8v6l8-10 8 10v12h12v-8l5-6 5 6v8h10v24z" fill="none" stroke="#D4AF37" stroke-width="1.4"/>
+          <path d="M52 58V44a8 8 0 0 1 16 0v14M24 58V46a4 4 0 0 1 8 0v12M88 58V46a4 4 0 0 1 8 0v12" fill="none" stroke="#D4AF37" stroke-width="1.2"/>
+        </svg>
+        <h2 class="venue-name">Shubh Vivah Lawns</h2>
+        <p class="venue-addr">Pune, Maharashtra</p>
+        <a class="btn-royal small ls" href="https://www.google.com/maps/search/?api=1&query=Shubh%20Vivah%20Lawns%2C%20Pune%2C%20Maharashtra" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Open Map
+        </a>
+      </div>
+      <div class="mini-grid rise">
+        <div class="mini">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3l4 3 4-3 4 4-3 3v11H7V10L4 7z"/></svg>
+          <h4 class="ls">Poshak / Attire</h4>
+          <p>Pastels for the day functions, festive for the evenings.</p>
+        </div>
+        <div class="mini">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8C10 4 6 4 7 7s5 1 5 1 4 2 5-1-3-3-5 1"/></svg>
+          <h4 class="ls">Gifts &amp; Blessings</h4>
+          <p>Your blessings are our greatest gift.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="sec">
+      <div class="panel rsvp rise">
+        <span class="head-hi deva">॥ उपस्थिति प्रार्थना ॥</span>
+        <h2 class="rsvp-title">Will You Join Us?</h2>
+        <p class="rsvp-quote deva">“आपके आगमन से हमारा वैवाहिक उत्सव परिपूर्ण होगा।”</p>
+        <p class="rsvp-by ls">Kindly respond by Friday, 26 February 2027</p>
+
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <label class="field">
+            <span class="ls">Guest / Family Name <em class="deva">(अतिथि का नाम)</em></span>
+            <input type="text" id="rsvpName" placeholder="e.g. Dr. Raghav Deshpande &amp; Family" autocomplete="name">
+          </label>
+          <fieldset class="choice">
+            <legend class="ls">Will you attend? <em class="deva">(स्वीकृति)</em></legend>
+            <button type="button" class="chip" data-v="yes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z"/></svg>
+              Joyfully Accept
+            </button>
+            <button type="button" class="chip" data-v="no">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 16s1.5-2 4-2 4 2 4 2M9 9h.01M15 9h.01"/></svg>
+              Regretfully Decline
+            </button>
+          </fieldset>
+          <label class="field">
+            <span class="ls">Shubh Aashirwad &amp; Wishes <em class="deva">(शुभकामनाएं)</em></span>
+            <textarea id="rsvpMsg" rows="3" placeholder="Write your heartfelt blessings or dietary preferences..."></textarea>
+          </label>
+          <button type="submit" class="submit ls" id="rsvpSubmit" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l14-7-5 14-2-6z"/></svg>
+            Send RSVP &amp; Blessings
+          </button>
+        </form>
+
+        <div class="thanks" id="thanks">
+          <span class="thanks-seal">✿</span>
+          <h3 id="thanksTitle">Dhanyavaad!</h3>
+          <p id="thanksText">Your blessings have reached us.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= FINALE ================= -->
+  <footer class="finale">
+    <button class="top-seal" id="toTop" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 16"><path d="M12 2c2 3 2 7 0 11-2-4-2-8 0-11zM12 13C9 11 5 10 2 11c2 3 6 4 10 2zm0 0c3-2 7-3 10-2-2 3-6 4-10 2z" fill="#FFE79A"/></svg>
+    </button>
+    <p class="ls">The Royal Wedding Affair · Pune, 2027</p>
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
